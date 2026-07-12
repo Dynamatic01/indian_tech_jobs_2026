@@ -15,10 +15,10 @@ The dashboard enables recruiters, job seekers, and analysts to explore market tr
 
 # 📸 Dashboard Preview
 
-> Replace the image below with your dashboard screenshot.
+
 
 <p align="center">
-<img src="images/dashboard.png" width="100%">
+<img src="images/Screenshot 2026-07-12 134625.png" width="100%">
 </p>
 
 ---
@@ -152,7 +152,7 @@ The dataset contains information about Indian Tech Jobs including:
 ## Overview
 
 <p align="center">
-<img src="images/overview.png" width="100%">
+<img src="images/Screenshot 2026-07-12 134625.png" width="100%">
 </p>
 
 ---
@@ -160,7 +160,7 @@ The dataset contains information about Indian Tech Jobs including:
 ## Salary Analysis
 
 <p align="center">
-<img src="images/salary.png" width="100%">
+<img src="images/Screenshot 2026-07-12 134652.png" width="100%">
 </p>
 
 ---
@@ -168,7 +168,7 @@ The dataset contains information about Indian Tech Jobs including:
 ## Skills Analysis
 
 <p align="center">
-<img src="images/skills.png" width="100%">
+<img src="images/Screenshot 2026-07-12 134701.png" width="100%">
 </p>
 
 ---
@@ -176,7 +176,7 @@ The dataset contains information about Indian Tech Jobs including:
 ## Company Analysis
 
 <p align="center">
-<img src="images/company.png" width="100%">
+<img src="images/Screenshot 2026-07-12 134712.png" width="100%">
 </p>
 
 ---
@@ -184,7 +184,7 @@ The dataset contains information about Indian Tech Jobs including:
 ## Location Analysis
 
 <p align="center">
-<img src="images/location.png" width="100%">
+<img src="images/Screenshot 2026-07-12 134753.png" width="100%">
 </p>
 
 ---
@@ -225,11 +225,11 @@ Job-Market-Analytics/
 
 **Mohit Mehta**
 
-📧 Email: your-email@example.com
+📧 Email: mehtamohit514@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: https://www.linkedin.com/in/mohit-mehta-726179307/
 
-🌐 GitHub: https://github.com/yourusername
+🌐 GitHub: https://github.com/Dynamatic01
 
 ---
 
